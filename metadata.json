@@ -1,0 +1,6 @@
+{
+  "name": "Axelite Web Kernel",
+  "description": "Open-source, framework-independent TypeScript kernel for building browser-based operating systems across PC, laptop, mobile, tablet, TV, and VR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
